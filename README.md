@@ -14,7 +14,7 @@ site/lib  ⎇ main
 
 - **Model**: the display name of the current model.
 - **Context**: `ctx 42% 84k` is usage relative to the auto-compact threshold, plus the input token
-  count. Colored on a gradient: green up to 50%, yellow by 70%, red by 90%.
+  count. Colored on a gradient: green up to 25%, yellow by 35%, red by 50%.
 - **5-hour and 7-day rate limits**: `5h 31%→78% 3h00m` is used now → projected at reset, then
   time until reset.
 

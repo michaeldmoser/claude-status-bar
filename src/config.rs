@@ -15,4 +15,4 @@ pub const RATE_STOP_SHIFT: f64 = 5.0;
 pub const WARMUP_YELLOW_AT: f64 = 50.0;
 pub const WARMUP_RED_AT: f64 = 80.0;
 
-pub const CONTEXT_STOPS: [(f64, Rgb); 3] = [(50.0, GREEN), (70.0, YELLOW), (90.0, RED)];
+pub const CONTEXT_STOPS: [(f64, Rgb); 3] = [(25.0, GREEN), (35.0, YELLOW), (50.0, RED)];

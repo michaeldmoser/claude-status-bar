@@ -54,7 +54,7 @@ mod tests {
 
     #[test]
     fn colors_follow_context_stops() {
-        assert_eq!(segment(Some(&window(Some(1.0), None, Some(30.0)))), format!("ctx {}", paint("30% 1", GREEN)));
-        assert_eq!(segment(Some(&window(Some(1.0), None, Some(95.0)))), format!("ctx {}", paint("95% 1", RED)));
+        assert_eq!(segment(Some(&window(Some(1.0), None, Some(25.0)))), format!("ctx {}", paint("25% 1", GREEN)));
+        assert_eq!(segment(Some(&window(Some(1.0), None, Some(50.0)))), format!("ctx {}", paint("50% 1", RED)));
     }
 }
